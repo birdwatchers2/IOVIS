@@ -1,0 +1,68 @@
+[
+  {
+    "version": 47,
+    "label": "Early standalone archive",
+    "url": "editions/47/index.html",
+    "sha256": "83ce4462f14a2d641fa5acbc82b91db8cbbc2b8aa49abc0a75932812442c979d"
+  },
+  {
+    "version": 52,
+    "label": "Legacy desktop and receiver",
+    "url": "editions/52/index.html",
+    "sha256": "8a084ca19a81c7938aa1da983344151412583c500e2c0f0a94233c08f133ae60"
+  },
+  {
+    "version": 55,
+    "label": "Unadvertised Watcher activity",
+    "url": "editions/55/index.html",
+    "sha256": "decf828afac76e268bdae7d13552ffa6682477acc2382066688b849dfc4cd6a4"
+  },
+  {
+    "version": 60,
+    "label": "Evidence and personnel registry",
+    "url": "editions/60/index.html",
+    "sha256": "b84fc93f47a3352613f9dc7b65d2196b51fc81958f882a7074b76aed76cf45cd"
+  },
+  {
+    "version": 63,
+    "label": "Optimized standalone edition",
+    "url": "editions/63/index.html",
+    "sha256": "a958d90b8481886a6f03d77e546fff176a317a0537f80da36adbbd94142f9865"
+  },
+  {
+    "version": 67,
+    "label": "Archive discrepancy edition",
+    "url": "editions/67/index.html",
+    "sha256": "8de1595b8239d11adbed23b19a2ba50ede55c7497336ef7bb80b2685e226a7e6"
+  },
+  {
+    "version": 70,
+    "label": "Notification and immersion release",
+    "url": "editions/70/index.html",
+    "sha256": "e1f8af63b3f9c5d117186288bff778b3651fce9bf33a8b8df92d4af6479abac1"
+  },
+  {
+    "version": 71,
+    "label": "Living archive / full news clip",
+    "url": "editions/71/index.html",
+    "sha256": "43edbd9f63d62fa106dfd8d0862c4fffa042e80e63896fa08a50cc63ca35be3d"
+  },
+  {
+    "version": 73,
+    "label": "Late Canva edition",
+    "url": "editions/73/index.html",
+    "sha256": "31706f1364525310939d89cf79e6a26c97c5d751ed52c2bd1f06579b4c363c2c"
+  },
+  {
+    "version": 74,
+    "label": "First GitHub edition",
+    "url": "editions/74/index.html",
+    "sha256": "db0818d8a79597ff097e9ce2cc568b4b4fda7ae75bb690d3675a9c641e862a28"
+  },
+  {
+    "version": 75,
+    "label": "Department and workstation expansion",
+    "url": "editions/75/index.html",
+    "sha256": "a02785d53d7ac56bd96711e36732aa0a93263a4ab3c80acd6e2dab57a6161ba3"
+  }
+]
