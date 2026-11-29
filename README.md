@@ -1,5 +1,5 @@
-# IVOIS 77 — Intelligence Directive
+# IVOIS — Revision 80
 
-Incremental update for Revision 76. Extract into the existing repository root, replace matching files, keep all existing assets and vault folders. Commit and push. No media was removed or recompressed.
+Incremental interface wording update for Revision 79. Extract into the repository root, replace matching files, commit and push. Keep existing assets and vault directories. No media or historical editions were modified.
 
-The terminal has local retrieval and authored character responses; it is not a generative model by default. Optional Chrome on-device Prompt API mode is user-initiated, supported-device only, may require a large model download, and has no server or API key. No personal information needed. Conversations are kept in memory unless the user enables local saving; CLEAR MEMORY removes saved conversations. In-character answers are fictional and may be disputed. This is a public fictional archive, not a real government service.
+The terminal automatically uses local authored responses and archive retrieval, with optional on-device model support when available. Local alias and conversation settings are unchanged. No real account credentials are required.
