@@ -1,0 +1,2 @@
+IVOIS 79 / Automatic intelligence
+Extract directly into your existing IOVIS repository root (revision 77 or 78), replace matching files, commit and push. Refresh after deployment. No visitor activation, model download or API key is required. The authored local assistant works by default; compatible browsers with a ready on-device language model automatically attempt generation when a question is submitted. If unavailable, slow or unsuccessful, it falls back to local responses. No external service or cloud AI is included.
